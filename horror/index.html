@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Скелетон Сіті — Хорор Втеча</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>СКЕЛЕТОН&nbsp;СІТІ</h1>
+    <p class="sub">Воно полює на тебе. Втечи з будинку.</p>
+
+    <div class="stage">
+      <canvas id="game" width="800" height="600"></canvas>
+
+      <!-- Стартове меню -->
+      <div class="overlay" id="menu">
+        <h2>СКЕЛЕТОН СІТІ</h2>
+        <p class="story">
+          Ти прокинувся в чужому будинку. Щось ходить у темряві й шепоче:<br />
+          <em>«ти маєш бути в скелетон сіті!»</em><br /><br />
+          Знайди <b>3 ключі</b>, відчини вихід і втечи. У тебе <b>5 життів</b>.
+        </p>
+        <ul class="howto">
+          <li><b>WASD / стрілки</b> — рух</li>
+          <li><b>E</b> — взаємодія (сейф, вихід)</li>
+          <li><b>Пробіл</b> — стріляти (коли є пушка)</li>
+        </ul>
+        <button id="startBtn">ПОЧАТИ</button>
+      </div>
+
+      <!-- Сейф -->
+      <div class="overlay hidden" id="safeOverlay">
+        <h2>🔒 СЕЙФ</h2>
+        <p>Введи код (4 цифри):</p>
+        <input id="codeInput" type="text" inputmode="numeric" maxlength="4" autocomplete="off" />
+        <div class="row">
+          <button id="codeSubmit">Відкрити</button>
+          <button id="codeCancel" class="ghost">Назад</button>
+        </div>
+        <p class="err" id="codeErr"></p>
+      </div>
+
+      <!-- Кінець -->
+      <div class="overlay hidden" id="endOverlay">
+        <h2 id="endTitle"></h2>
+        <p id="endText"></p>
+        <button id="restartBtn">ГРАТИ ЗНОВУ</button>
+      </div>
+    </div>
+
+    <p class="hint">Підказка: код від сейфа захований на записці десь у будинку.</p>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

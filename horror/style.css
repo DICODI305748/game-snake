@@ -1,0 +1,103 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #05060a;
+  color: #c7ccd6;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.wrap { text-align: center; }
+
+h1 {
+  font-size: 2.4rem;
+  letter-spacing: 0.25em;
+  color: #b91c1c;
+  text-shadow: 0 0 16px rgba(185, 28, 28, 0.6);
+  margin-bottom: 0.2rem;
+}
+
+.sub { color: #6b7280; margin-bottom: 1rem; font-style: italic; }
+
+.stage {
+  position: relative;
+  width: 800px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  background: #07080d;
+  border: 2px solid #1b1f2a;
+  border-radius: 10px;
+  box-shadow: 0 0 40px rgba(185, 28, 28, 0.15);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 2rem;
+  background: rgba(5, 6, 10, 0.92);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.overlay.hidden { display: none; }
+
+.overlay h2 {
+  color: #ef4444;
+  letter-spacing: 0.15em;
+  text-shadow: 0 0 14px rgba(239, 68, 68, 0.5);
+}
+
+.story { max-width: 560px; line-height: 1.7; color: #aab1bf; }
+.story em { color: #ef4444; font-weight: 600; }
+
+.howto { list-style: none; color: #8b93a3; font-size: 0.92rem; line-height: 1.9; }
+.howto b { color: #d1d5db; }
+
+button {
+  background: #b91c1c;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 2rem;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.08s, background 0.2s;
+}
+button:hover { background: #dc2626; }
+button:active { transform: scale(0.96); }
+button.ghost { background: #1f2430; }
+button.ghost:hover { background: #2a3140; }
+
+.row { display: flex; gap: 0.75rem; }
+
+#codeInput {
+  font-size: 1.6rem;
+  letter-spacing: 0.5em;
+  text-align: center;
+  width: 180px;
+  padding: 0.5rem;
+  background: #0d0f16;
+  border: 2px solid #b91c1c;
+  border-radius: 6px;
+  color: #fff;
+}
+
+.err { color: #f87171; min-height: 1.2rem; font-size: 0.9rem; }
+
+.hint { margin-top: 0.9rem; color: #4b5563; font-size: 0.85rem; }
